@@ -21,11 +21,11 @@
     }
   },
   "APK": {
-    "版本号": 30,
-    "版本名": "1.29-beta",
-    "sha256": "d3ecec9b47f3beef2954097fadaaf0ab49f61b1e384c8cd400d85aa6d63599cf",
-    "大小": 4076305,
+    "版本号": 31,
+    "版本名": "1.30-beta",
+    "sha256": "b170fe916c78ffa03d744f7e61c78098907f5ff6b42ac5a686bd112a01375eb8",
+    "大小": 4077629,
     "地址": "https://gitee.com/flyten1129/qq-comment/releases/download/beta/qq-comment-beta.apk",
-    "备用地址": "https://github.com/xiaogubiaobai/qq-comment/releases/download/v1.29-beta/qq-comment-beta.apk"
+    "备用地址": "https://github.com/xiaogubiaobai/qq-comment/releases/download/v1.30-beta/qq-comment-beta.apk"
   }
 }
